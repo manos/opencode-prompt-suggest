@@ -1,3 +1,5 @@
+> **Moved:** This plugin now lives in [manos/opencode-plugins](https://github.com/manos/opencode-plugins/tree/main/packages/prompt-suggest). This repository is archived.
+
 # opencode-prompt-suggest
 
 OpenCode Desktop V2 plugin for fast, reliable Codex-style next-prompt ghost-text suggestions in the composer. Press `Tab` to accept into your draft without sending.
